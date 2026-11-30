@@ -130,4 +130,4 @@ Les contributions sont les bienvenues! N'hésitez pas à ouvrir une issue ou une
 
 ## Support
 
-Pour toute question ou problème, consultez la section [Dépannage](troubleshooting/network-debugging.md) ou ouvrez une issue sur GitHub.
+Pour toute question ou problème, consultez la section [Dépannage](troubleshooting/network-debugging.md), ouvrez une issue sur GitHub ou écrivez à [support@essensys.fr](mailto:support@essensys.fr).

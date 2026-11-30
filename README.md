@@ -455,7 +455,7 @@ Utilisez les [GitHub Issues](https://github.com/votre-username/client-essensys-l
 
 - **Issues**: Pour les bugs et demandes de fonctionnalités
 - **Discussions**: Pour les questions générales (si activé)
-- **Email**: Pour les questions privées ou sensibles
+- **Email**: [support@essensys.fr](mailto:support@essensys.fr) pour les questions privées ou sensibles
 
 ### Code de Conduite
 
